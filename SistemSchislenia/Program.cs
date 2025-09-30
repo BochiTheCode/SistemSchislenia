@@ -1,5 +1,5 @@
 ﻿using System;
-
+//в 16сс добавить
 class Program
 {
     static void Main(string[] args)
@@ -43,7 +43,7 @@ class Program
 
                     Console.WriteLine("\nДополнительные действия:");
                     Console.WriteLine("1 - Перевести в восьмеричную систему");
-                    Console.WriteLine("2 - Выход в главное меню");
+                    Console.WriteLine("2 - В меню");
                     Console.Write("Ваш выбор: ");
 
                     string subChoice = Console.ReadLine();
@@ -54,19 +54,19 @@ class Program
                     }
                     else if (subChoice != "2")
                     {
-                        Console.WriteLine("Неверный выбор. Возвращение в главное меню.");
+                        Console.WriteLine("В меню");
                     }
                 }
                 else if (choice == "2")
                 {
                     // В восьмеричную
                     long number = long.Parse(input);
-                    string octal = Convert.ToString(number, 8);
-                    Console.WriteLine($"Число {number} в восьмеричной системе: {octal}");
+                    string vosmerich = Convert.ToString(number, 8);
+                    Console.WriteLine($"Число {number} в восьмеричной системе: {vosmerich}");
 
                     Console.WriteLine("\nДополнительные действия:");
                     Console.WriteLine("1 - Перевести в двоичную систему");
-                    Console.WriteLine("2 - Выход в главное меню");
+                    Console.WriteLine("2 - В меню");
                     Console.Write("Ваш выбор: ");
 
                     string subChoice = Console.ReadLine();
@@ -77,7 +77,7 @@ class Program
                     }
                     else 
                     {
-                        Console.WriteLine("Возвращение в главное меню");
+                        Console.WriteLine("В меню");
                     }
                 }
                 else if (choice == "3")
@@ -120,8 +120,8 @@ class Program
                         }
                         else if (targetBase == "8")
                         {
-                            string octal = Convert.ToString(decimalNumber, 8);
-                            Console.WriteLine($"Число {decimalNumber} в восьмеричной системе: {octal}");
+                            string vosmerich = Convert.ToString(decimalNumber, 8);
+                            Console.WriteLine($"Число {decimalNumber} в восьмеричной системе: {vosmerich}");
                         }
                         else
                         {
@@ -130,7 +130,7 @@ class Program
                     }
                     else if (subChoice != "2")
                     {
-                        Console.WriteLine("Возвращение в главное меню.");
+                        Console.WriteLine("В меню");
                     }
                 }
             }
