@@ -1,5 +1,5 @@
 ﻿using System;
-//в 16сс добавить
+//в 16сс добавить вроде есть
 class Program
 {
     static void Main(string[] args)
